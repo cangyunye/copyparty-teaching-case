@@ -1,0 +1,68 @@
+:root {
+  --bg: #141821; --fg: #d6dbe6; --mut: #8a93a6;
+  --acc: #4f9cf9; --row: #1b2130; --line: #232b3b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.5 system-ui, sans-serif; background: var(--bg); color: var(--fg); }
+a { color: var(--fg); text-decoration: none; }
+a:hover { color: var(--acc); }
+code { font-family: ui-monospace, monospace; font-size: 12px; background: #10141c; padding: 1px 5px; border-radius: 4px; }
+
+header {
+  display: flex; align-items: center; gap: 18px; flex-wrap: wrap;
+  padding: 14px 22px; background: #10141c; border-bottom: 1px solid var(--line);
+}
+h1 { font-size: 17px; margin: 0; white-space: nowrap; }
+#crumbs { flex: 1; min-width: 200px; }
+#crumbs a { color: var(--acc); }
+#actions { display: flex; align-items: center; gap: 12px; }
+#perm { color: var(--mut); font-size: 12px; letter-spacing: 2px; }
+button {
+  background: var(--acc); color: #fff; border: 0; border-radius: 6px;
+  padding: 6px 14px; cursor: pointer; font-size: 14px;
+}
+button:hover { filter: brightness(1.1); }
+button.rm { background: transparent; color: #e5606a; padding: 2px 8px; }
+
+#progress { display: none; height: 20px; background: #10141c; position: sticky; top: 0; }
+#bar {
+  height: 100%; width: 0; overflow: hidden; white-space: nowrap;
+  background: linear-gradient(90deg, var(--acc), #7ee787);
+  color: #001; font-size: 12px; text-align: center; transition: width 0.15s;
+}
+
+main { padding: 6px 10px 40px; }
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; color: var(--mut); font-weight: 500; padding: 10px 12px; }
+td { padding: 8px 12px; border-bottom: 1px solid var(--line); }
+tbody tr:hover { background: var(--row); }
+a.dir { color: #f5c26b; font-weight: 600; }
+.empty { color: var(--mut); text-align: center; padding: 46px 12px; }
+
+#dropzone {
+  display: none; position: fixed; inset: 0; z-index: 9;
+  background: rgba(79, 156, 249, 0.12); border: 3px dashed var(--acc);
+  align-items: center; justify-content: center; font-size: 24px; color: var(--acc);
+}
+footer { padding: 18px 22px; color: var(--mut); font-size: 12px; }
+
+/* 登录页 */
+#who { color: var(--acc); font-size: 13px; }
+#outbtn { background: transparent; color: var(--mut); border: 1px solid var(--line); padding: 4px 10px; }
+#outbtn:hover { color: var(--fg); border-color: var(--mut); }
+.login-body { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 88vh; gap: 24px; }
+.login-card {
+  width: 340px; padding: 34px 34px 28px; border-radius: 10px;
+  background: #10141c; border: 1px solid var(--line);
+  display: flex; flex-direction: column; gap: 14px;
+}
+.login-card h1 { margin: 0; font-size: 20px; }
+.login-hint { margin: 0; color: var(--mut); font-size: 13px; }
+.login-card label { display: flex; flex-direction: column; gap: 5px; font-size: 13px; color: var(--mut); }
+.login-card input {
+  background: var(--bg); color: var(--fg); border: 1px solid var(--line);
+  border-radius: 6px; padding: 9px 12px; font-size: 14px; outline: none;
+}
+.login-card input:focus { border-color: var(--acc); }
+.login-card button { margin-top: 6px; padding: 10px; font-size: 15px; }
+#err { display: none; color: #e5606a; font-size: 13px; }

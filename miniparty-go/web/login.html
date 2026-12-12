@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>miniparty 登录</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/-/style.css">
+</head>
+<body class="login-body">
+<form class="login-card" method="post" action="/login">
+  <h1>📦 miniparty</h1>
+  <p class="login-hint">此卷需要账户登录</p>
+  <input type="hidden" name="back" id="back">
+  <label>用户名 <input name="user" autocomplete="username" autofocus></label>
+  <label>密码 <input name="pass" type="password" autocomplete="current-password"></label>
+  <div id="err">用户名或密码错误</div>
+  <button>登录</button>
+</form>
+<footer>登录后由会话 cookie 保持身份 · 命令行客户端可直接用 Basic Auth：curl -u 用户:密码 …</footer>
+<script src="/-/login.js"></script>
+</body>
+</html>

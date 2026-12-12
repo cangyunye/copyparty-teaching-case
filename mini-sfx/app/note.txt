@@ -1,0 +1,1 @@
+payload 里不只能放代码——图片、字体、sqlite 库、任何二进制都可以（copyparty 把整个 web 前端 gz 之后也塞了进来）

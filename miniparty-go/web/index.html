@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>miniparty</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/-/style.css">
+</head>
+<body>
+<header>
+  <h1>📦 miniparty</h1>
+  <nav id="crumbs"></nav>
+  <div id="actions">
+    <span id="perm" title="卷权限"></span>
+    <span id="who" title="当前身份"></span>
+    <button id="outbtn" hidden title="退出登录">登出</button>
+    <button id="upbtn" hidden>⬆ 上传</button>
+    <input type="file" id="fileinp" multiple hidden>
+  </div>
+</header>
+<div id="progress"><div id="bar"></div></div>
+<main>
+  <table id="list">
+    <thead><tr><th>名称</th><th>大小</th><th>修改时间</th><th></th></tr></thead>
+    <tbody></tbody>
+  </table>
+</main>
+<div id="dropzone">松手，上传到当前目录</div>
+<footer>miniparty —— copyparty 设计的 Go 教学复刻 · 命令行上传：<code>curl -T 任意文件 http://host:port/卷/路径/文件名</code></footer>
+<script src="/-/app.js"></script>
+</body>
+</html>
